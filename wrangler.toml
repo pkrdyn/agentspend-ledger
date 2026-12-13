@@ -1,0 +1,31 @@
+name = "agentspend-ledger"
+main = "src/worker/index.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = []
+
+# Cloudflare Workers Free Tier: 100k req/day, 10ms CPU/req
+# D1 Free Tier: 5M reads/day, 100k writes/day, 5GB storage
+# Cron Triggers Free Tier: up to 5 schedules
+
+[[d1_databases]]
+binding = "DB"
+database_name = "agentspend-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[triggers]
+# Weekly Monday 09:00 UTC digest + budget alerts + retention pruning
+crons = ["0 9 * * 1"]
+
+[vars]
+PUBLIC_BASE_URL = "https://agentspend-ledger.your-subdomain.workers.dev"
+DEFAULT_RETENTION_DAYS = "30"
+BRAND_NAME = "AgentSpend Ledger"
+SUPPORT_EMAIL = "support@agentspend-ledger.example"
+GITHUB_REPO_URL = "https://github.com/PavanNeerudu/agentspend-ledger"
+CHECKOUT_TEAM_URL = ""
+CHECKOUT_SCALE_URL = ""
+# Set secrets via `wrangler secret put`:
+#   wrangler secret put DODO_WEBHOOK_SECRET
+#   wrangler secret put POLAR_WEBHOOK_SECRET
+#   wrangler secret put ADMIN_API_KEY
