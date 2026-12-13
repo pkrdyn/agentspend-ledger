@@ -10,7 +10,7 @@ compatibility_flags = []
 [[d1_databases]]
 binding = "DB"
 database_name = "agentspend-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "16d0ebab-1d4f-446b-b41c-f1d633cf2d68"
 migrations_dir = "migrations"
 
 [triggers]
@@ -18,10 +18,10 @@ migrations_dir = "migrations"
 crons = ["0 9 * * 1"]
 
 [vars]
-PUBLIC_BASE_URL = "https://agentspend-ledger.your-subdomain.workers.dev"
+PUBLIC_BASE_URL = "https://agentspend-ledger.pkrdyn.workers.dev"
 DEFAULT_RETENTION_DAYS = "30"
 BRAND_NAME = "AgentSpend Ledger"
-SUPPORT_EMAIL = "support@agentspend-ledger.example"
+SUPPORT_EMAIL = "pkrdyn@gmail.com"
 GITHUB_REPO_URL = "https://github.com/PavanNeerudu/agentspend-ledger"
 CHECKOUT_TEAM_URL = ""
 CHECKOUT_SCALE_URL = ""
