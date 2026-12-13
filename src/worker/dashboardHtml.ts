@@ -9,7 +9,7 @@ function escAttr(s: string): string {
 export function renderDashboardHtml(publicBaseUrl: string, siteCtx?: SitePageContext): string {
   const safeBase = escAttr(publicBaseUrl.replace(/\/+$/, ''));
   const brand = escAttr(siteCtx?.brandName ?? 'AgentSpend Ledger');
-  const repoUrl = escAttr(siteCtx?.githubRepoUrl ?? 'https://github.com/PavanNeerudu/agentspend-ledger');
+  const repoUrl = escAttr(siteCtx?.githubRepoUrl ?? 'https://github.com/pkrdyn/agentspend-ledger');
   return `<!DOCTYPE html>
 <html lang="en">
 <head>

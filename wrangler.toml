@@ -22,7 +22,7 @@ PUBLIC_BASE_URL = "https://agentspend-ledger.pkrdyn.workers.dev"
 DEFAULT_RETENTION_DAYS = "30"
 BRAND_NAME = "AgentSpend Ledger"
 SUPPORT_EMAIL = "pkrdyn@gmail.com"
-GITHUB_REPO_URL = "https://github.com/PavanNeerudu/agentspend-ledger"
+GITHUB_REPO_URL = "https://github.com/pkrdyn/agentspend-ledger"
 CHECKOUT_TEAM_URL = ""
 CHECKOUT_SCALE_URL = ""
 # Set secrets via `wrangler secret put`:

@@ -194,7 +194,7 @@ export function createWorkerApp(options: CreateWorkerAppOptions = {}): Hono<{ Bi
       githubRepoUrl:
         options.githubRepoUrl ??
         env?.GITHUB_REPO_URL ??
-        'https://github.com/PavanNeerudu/agentspend-ledger',
+        'https://github.com/pkrdyn/agentspend-ledger',
       checkoutTeamUrl: options.checkoutTeamUrl ?? env?.CHECKOUT_TEAM_URL ?? '',
       checkoutScaleUrl: options.checkoutScaleUrl ?? env?.CHECKOUT_SCALE_URL ?? '',
     };
