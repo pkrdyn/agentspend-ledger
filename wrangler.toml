@@ -23,8 +23,8 @@ DEFAULT_RETENTION_DAYS = "30"
 BRAND_NAME = "AgentSpend Ledger"
 SUPPORT_EMAIL = "pkrdyn@gmail.com"
 GITHUB_REPO_URL = "https://github.com/pkrdyn/agentspend-ledger"
-CHECKOUT_TEAM_URL = ""
-CHECKOUT_SCALE_URL = ""
+CHECKOUT_TEAM_URL = "https://checkout.dodopayments.com/buy/pdt_0NuPGMG1O5y3azvgIgmCv?quantity=1&redirect_url=https://agentspend-ledger.pkrdyn.workers.dev"
+CHECKOUT_SCALE_URL = "https://checkout.dodopayments.com/buy/pdt_0NuPGcI9E7tvarP6vLwB2?quantity=1&redirect_url=https://agentspend-ledger.pkrdyn.workers.dev"
 # Set secrets via `wrangler secret put`:
 #   wrangler secret put DODO_WEBHOOK_SECRET
 #   wrangler secret put POLAR_WEBHOOK_SECRET
