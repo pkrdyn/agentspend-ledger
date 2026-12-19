@@ -4,6 +4,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+**Live Demo & Hosted Free Tier:** [https://agentspend-ledger.pkrdyn.workers.dev](https://agentspend-ledger.pkrdyn.workers.dev) · **Pricing ($0 Free / $19 Team / $49 Scale):** [/pricing](https://agentspend-ledger.pkrdyn.workers.dev/pricing)  
+Try the 40-seat interactive demo immediately, spin up a Hosted Free workspace (up to 3 active developers) in 60 seconds, or self-host the entire MIT stack on your own Cloudflare account for $0/mo.
+
 ## Why AgentSpend Ledger?
 
 Engineering leaders and finance teams on **Team-plan AI coding subscriptions (10–150 seats)** face a costly blind spot (documented across `anthropics/claude-code#27780`, `#69304`, and `#58286`):
